@@ -1,6 +1,6 @@
 # LAST NEWS
 
-The driver included in FreeBSD 16 and 15.2 CURRENT works correctly. You will soon no longer need my patch :-)
+I’ve tested the driver included in FreeBSD 16 and 15.2 CURRENT works correctly. You will soon no longer need my patch :-)
 
 
 # FreeBSD15-aquantia-P620
